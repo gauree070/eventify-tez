@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — TezEvents</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="dashboard-page">
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <img
+          src="assets\image\tez-logo.png"
+          alt="TezEvents"
+          width="70"
+          height="70"
+        />
+
+        <div class="logo">TezEvents</div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="create-event.html" class="active">Create Event</a></li>
+            <li><a href="#">My Events</a></li>
+            <li><a href="#">Analytics</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <span class="user-greeting">Welcome, Gauree!</span>
+          <a href="index.html" class="btn btn-outline">Log Out</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard-main">
+      <div class="container">
+        <!-- Quick Stats Cards -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">🎟️</div>
+            <h3>Upcoming Events</h3>
+            <p class="stat-value">7</p>
+            <p class="stat-change positive">+2 this month</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <h3>Total Attendees</h3>
+            <p class="stat-value">1,842</p>
+            <p class="stat-change positive">+14%</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">₹</div>
+            <h3>Revenue</h3>
+            <p class="stat-value">₹4,92,000</p>
+            <p class="stat-change positive">+28%</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">📊</div>
+            <h3>Engagement Rate</h3>
+            <p class="stat-value">87%</p>
+            <p class="stat-change negative">-3%</p>
+          </div>
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions">
+          <h2>Quick Actions</h2>
+          <div class="actions-grid">
+            <a href="create-event.html" class="action-card primary">
+              <span class="action-icon">+</span>
+              <h3>Create New Event</h3>
+              <p>Start hosting your next big gathering</p>
+            </a>
+            <div class="action-card">
+              <span class="action-icon">📅</span>
+              <h3>Manage Events</h3>
+              <p>View, edit & promote your events</p>
+            </div>
+            <div class="action-card">
+              <span class="action-icon">📈</span>
+              <h3>View Analytics</h3>
+              <p>Check attendance, revenue & insights</p>
+            </div>
+            <div class="action-card">
+              <span class="action-icon">🤝</span>
+              <h3>Attendee Check-in</h3>
+              <p>Use QR scanner for fast entry</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Upcoming Events List -->
+        <section class="upcoming-events">
+          <div class="section-header">
+            <h2>Upcoming Events</h2>
+            <a href="#" class="view-all">View All →</a>
+          </div>
+
+          <div class="events-list">
+            <!-- Example events – can be dynamic later -->
+            <div class="event-item">
+              <div class="event-date">Mar 15–17, 2026</div>
+              <div class="event-info">
+                <h3>Tech Summit Nagpur 2026</h3>
+                <p>AI, Web3 & Future of Work – 5,000+ expected</p>
+              </div>
+              <div class="event-stats">
+                <span>Tickets Sold: 3,240 / 5,000</span>
+                <span>Revenue: ₹3,89,000</span>
+              </div>
+              <div class="event-actions">
+                <a href="#" class="btn btn-outline small">Edit</a>
+                <a href="#" class="btn btn-primary small">View Details</a>
+              </div>
+            </div>
+
+            <div class="event-item">
+              <div class="event-date">Apr 5, 2026</div>
+              <div class="event-info">
+                <h3>Startup Pitch Night</h3>
+                <p>Local founders pitching to investors</p>
+              </div>
+              <div class="event-stats">
+                <span>Registrations: 180</span>
+                <span>Free Event</span>
+              </div>
+              <div class="event-actions">
+                <a
+                  href="create-event.html?edit=${event.id}"
+                  class="btn btn-outline small"
+                  >Edit</a
+                >
+                <a
+                  href="event-detail.html?id=${event.id}"
+                  class="btn btn-primary small"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <!-- Add more as needed -->
+          </div>
+        </section>
+
+        <!-- Placeholder for Chart Section -->
+        <section class="chart-section">
+          <h2>Revenue & Attendance Trends</h2>
+          <div class="chart-placeholder">
+            <p>
+              [Chart.js or ApexCharts placeholder – Revenue line + Attendance
+              bar over last 6 months]
+            </p>
+            <small
+              >Integrate charting library in production for dynamic
+              graphs</small
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

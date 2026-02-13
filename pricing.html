@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing — Enventify | Simple & Transparent Plans</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header (reuse from index) -->
+    <header class="header">
+      <div class="container">
+        <img
+          src="assets\image\tez-logo.png"
+          alt="TezEvents"
+          width="70"
+          height="70"
+        />
+
+        <div class="logo">TezEvents</div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="pricing.html" class="active">Pricing</a></li>
+            <li><a href="event-detail.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#" class="btn btn-outline">Log In</a>
+          <a href="#" class="btn btn-primary">Get Started Free</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero / Pricing Intro -->
+    <section class="pricing-hero">
+      <div class="container">
+        <h1>Simple, Transparent Pricing</h1>
+        <p>
+          Choose the plan that fits your events — no hidden fees, no
+          surprises.<br />Start free, scale as you grow.
+        </p>
+
+        <div class="pricing-toggle">
+          <button class="toggle-btn active" data-period="monthly">
+            Monthly
+          </button>
+          <button class="toggle-btn" data-period="yearly">
+            Yearly <span class="save-badge">Save 20%</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="pricing-plans">
+      <div class="container">
+        <div class="plans-grid">
+          <!-- Free / Starter Plan -->
+          <div class="plan-card popular">
+            <div class="plan-header">
+              <h3>Starter</h3>
+              <p class="price" data-monthly="Free" data-yearly="Free">
+                <span class="amount">Free</span>
+              </p>
+              <p class="period">forever for small events</p>
+            </div>
+            <ul class="plan-features">
+              <li>Up to 100 attendees per event</li>
+              <li>Basic ticketing & registration</li>
+              <li>Event page & custom branding</li>
+              <li>Email notifications</li>
+              <li>Basic analytics</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-full">Get Started Free</a>
+          </div>
+
+          <!-- Pro / Grow Plan (highlighted as popular) -->
+          <div class="plan-card featured">
+            <div class="popular-badge">Most Popular</div>
+            <div class="plan-header">
+              <h3>Pro</h3>
+              <p class="price" data-monthly="₹999" data-yearly="₹799">
+                <span class="amount">₹999</span><small>/mo</small>
+              </p>
+              <p class="period">billed monthly • or ₹9,588 yearly (save 20%)</p>
+            </div>
+            <ul class="plan-features">
+              <li>Unlimited events & attendees</li>
+              <li>Advanced ticketing (discounts, promo codes)</li>
+              <li>Custom domain & full branding</li>
+              <li>Networking & matchmaking tools</li>
+              <li>Live check-in with QR codes</li>
+              <li>Detailed analytics & reports</li>
+              <li>Priority email support</li>
+              <li>Integrations (Zoom, Google Calendar)</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-full">Start 14-day Trial</a>
+          </div>
+
+          <!-- Enterprise / Custom Plan -->
+          <div class="plan-card">
+            <div class="plan-header">
+              <h3>Enterprise</h3>
+              <p class="price">
+                <span class="amount">Custom</span>
+              </p>
+              <p class="period">for large-scale & complex events</p>
+            </div>
+            <ul class="plan-features">
+              <li>Everything in Pro +</li>
+              <li>Dedicated account manager</li>
+              <li>API access & custom integrations</li>
+              <li>White-label mobile event app</li>
+              <li>On-site support & training</li>
+              <li>Advanced security & compliance</li>
+              <li>Multi-event management dashboard</li>
+              <li>SLA & premium support (24/7)</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-full">Contact Sales</a>
+          </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="comparison-table">
+          <h2>Compare Plans</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th>Pro</th>
+                <th>Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Max attendees per event</td>
+                <td>100</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <td>Number of events</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <td>Basic ticketing</td>
+                <td>✓</td>
+                <td>✓</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Promo codes & discounts</td>
+                <td>—</td>
+                <td>✓</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Custom branding & domain</td>
+                <td>Basic</td>
+                <td>Full</td>
+                <td>Full + White-label</td>
+              </tr>
+              <tr>
+                <td>Networking tools</td>
+                <td>—</td>
+                <td>✓</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Check-in & QR badges</td>
+                <td>Basic</td>
+                <td>Advanced</td>
+                <td>Advanced + On-site</td>
+              </tr>
+              <tr>
+                <td>Analytics & reports</td>
+                <td>Basic</td>
+                <td>Detailed</td>
+                <td>Advanced + Export</td>
+              </tr>
+              <tr>
+                <td>Integrations</td>
+                <td>Limited</td>
+                <td>Standard</td>
+                <td>Custom API</td>
+              </tr>
+              <tr>
+                <td>Support</td>
+                <td>Community</td>
+                <td>Priority Email</td>
+                <td>24/7 + Dedicated</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- FAQ or Final CTA -->
+        <div class="pricing-cta">
+          <h2>Ready to Host Better Events?</h2>
+          <p>Start with our free plan today — upgrade anytime.</p>
+          <a href="#" class="btn btn-primary btn-lg">Get Started Free</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (reuse or copy from index.html) -->
+    <footer class="footer">
+      <!-- ... same as index.html footer ... -->
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

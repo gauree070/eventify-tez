@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create New Event — TezEvents</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="create-event-page">
+    <!-- Header (simplified for dashboard-like feel) -->
+    <header class="header">
+      <div class="container">
+        <img
+          src="assets\image\tez-logo.png"
+          alt="TezEvents"
+          width="70"
+          height="70"
+        />
+
+        <div class="logo">TezEvents</div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Back to Home</a></li>
+            <li><a href="#">My Events</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="create-event-main">
+      <div class="container">
+        <!-- Progress Bar -->
+        <div class="wizard-progress">
+          <div class="progress-bar">
+            <div
+              class="progress-fill"
+              id="progressFill"
+              style="width: 20%"
+            ></div>
+          </div>
+          <div class="steps">
+            <div class="step active" data-step="1">1. Basics</div>
+            <div class="step" data-step="2">2. Details</div>
+            <div class="step" data-step="3">3. Tickets</div>
+            <div class="step" data-step="4">4. Settings</div>
+            <div class="step" data-step="5">5. Review</div>
+          </div>
+        </div>
+
+        <!-- Form Steps -->
+        <form id="createEventForm" class="wizard-form">
+          <!-- Step 1: Basic Info -->
+          <div class="step-content active" id="step1">
+            <h2>Event Basics</h2>
+            <p class="step-subtitle">Let's start with the essentials.</p>
+
+            <div class="form-group">
+              <label for="eventTitle">Event Title *</label>
+              <input
+                type="text"
+                id="eventTitle"
+                placeholder="e.g., Tech Summit Nagpur 2026"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group half">
+                <label>Event Type *</label>
+                <select required>
+                  <option value="">Select type</option>
+                  <option value="in-person">In-Person</option>
+                  <option value="virtual">Virtual</option>
+                  <option value="hybrid">Hybrid</option>
+                </select>
+              </div>
+              <div class="form-group half">
+                <label for="eventCategory">Category *</label>
+                <select id="eventCategory" required>
+                  <option value="">Choose category</option>
+                  <option value="tech">Technology & AI</option>
+                  <option value="business">Business & Startups</option>
+                  <option value="design">Design & Creative</option>
+                  <option value="music">Music & Entertainment</option>
+                  <option value="education">Education & Workshops</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="startDate">Start Date & Time *</label>
+                <input type="datetime-local" id="startDate" required />
+              </div>
+              <div class="form-group half">
+                <label for="endDate">End Date & Time *</label>
+                <input type="datetime-local" id="endDate" required />
+              </div>
+            </div>
+
+            <div class="form-group" id="locationGroup">
+              <label for="location">Venue / Location *</label>
+              <input
+                type="text"
+                id="location"
+                placeholder="e.g., VNIT Nagpur or Online via Zoom"
+              />
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn btn-primary next-btn">
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Details -->
+          <div class="step-content" id="step2">
+            <h2>Event Details</h2>
+            <p class="step-subtitle">Tell attendees what to expect.</p>
+
+            <div class="form-group">
+              <label for="shortDesc">Short Summary (tagline) *</label>
+              <input
+                type="text"
+                id="shortDesc"
+                placeholder="Join 5000+ innovators for the future of tech"
+                maxlength="120"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="fullDesc">Full Description *</label>
+              <textarea
+                id="fullDesc"
+                rows="8"
+                placeholder="Detailed info about agenda, speakers, what attendees will gain..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Event Image / Banner</label>
+              <div class="file-upload">
+                <input type="file" id="eventImage" accept="image/*" />
+                <p>Drag & drop or click to upload (recommended 1200×628 px)</p>
+              </div>
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn btn-outline prev-btn">
+                ← Previous
+              </button>
+              <button type="button" class="btn btn-primary next-btn">
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Tickets -->
+          <div class="step-content" id="step3">
+            <h2>Tickets & Pricing</h2>
+            <p class="step-subtitle">Define ticket types and availability.</p>
+
+            <div id="ticketTypesContainer">
+              <!-- Dynamic ticket fields added via JS -->
+            </div>
+
+            <button type="button" id="addTicketBtn" class="btn btn-outline">
+              + Add Ticket Type
+            </button>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn btn-outline prev-btn">
+                ← Previous
+              </button>
+              <button type="button" class="btn btn-primary next-btn">
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 4: Settings -->
+          <div class="step-content" id="step4">
+            <h2>Event Settings</h2>
+            <p class="step-subtitle">
+              Control visibility and registration rules.
+            </p>
+
+            <div class="form-group">
+              <label>Event Visibility</label>
+              <label class="radio-label"
+                ><input type="radio" name="visibility" value="public" checked />
+                Public (discoverable & shareable)</label
+              >
+              <label class="radio-label"
+                ><input type="radio" name="visibility" value="private" />
+                Private (invite/link only)</label
+              >
+            </div>
+
+            <div class="form-group">
+              <label>Registration Options</label>
+              <label
+                ><input type="checkbox" checked /> Require approval for
+                registrations</label
+              >
+              <label
+                ><input type="checkbox" /> Collect attendee phone number</label
+              >
+              <label
+                ><input type="checkbox" /> Allow waitlist when sold out</label
+              >
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn btn-outline prev-btn">
+                ← Previous
+              </button>
+              <button type="button" class="btn btn-primary next-btn">
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 5: Review & Publish -->
+          <div class="step-content" id="step5">
+            <h2>Review & Publish</h2>
+            <p class="step-subtitle">
+              Double-check everything before going live.
+            </p>
+
+            <div class="review-summary" id="reviewSummary">
+              <!-- Filled dynamically by JS -->
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn btn-outline prev-btn">
+                ← Previous
+              </button>
+              <button type="submit" class="btn btn-primary btn-lg">
+                Publish Event →
+              </button>
+            </div>
+
+            <div class="form-group">
+              <label>Event Image / Banner (recommended 1200×628 px)</label>
+              <div class="file-upload" id="fileUploadArea">
+                <input type="file" id="eventImage" accept="image/*" hidden />
+                <div class="upload-content">
+                  <div class="upload-icon">📤</div>
+                  <p><strong>Click to browse</strong> or drag & drop here</p>
+                  <small>PNG, JPG, GIF, WEBP (max 5MB recommended)</small>
+                </div>
+              </div>
+
+              <!-- NEW: Preview container -->
+              <div class="image-preview" id="imagePreview">
+                <img id="previewImg" src="" alt="Event banner preview" />
+                <button type="button" id="removeImage" class="remove-preview">
+                  × Remove
+                </button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/create-event.js"></script>
+
+    <!-- ──────────────────────────────────────────────── -->
+    <!-- PUBLISH EVENT LOGIC – added without changing your code -->
+    <!-- ──────────────────────────────────────────────── -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const publishBtn = document.querySelector(
+          '#step5 button[type="submit"]',
+        );
+
+        if (publishBtn) {
+          publishBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            // Basic check – you can make this more strict later
+            const title = document.getElementById("eventTitle")?.value.trim();
+            if (!title) {
+              alert("Please enter at least the event title before publishing.");
+              return;
+            }
+
+            // Collect basic data for confirmation (expand as needed)
+            const eventTitle = title || "New Event";
+            const startDate =
+              document.getElementById("startDate")?.value || "Not set";
+            const endDate =
+              document.getElementById("endDate")?.value || "Not set";
+
+            // Show success popup
+            const popup = document.createElement("div");
+            popup.style.cssText = `
+              position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+              background: #00403d; color: white; padding: 40px 60px;
+              border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+              z-index: 9999; text-align: center; max-width: 500px;
+              font-family: 'Rubik', sans-serif;
+            `;
+
+            popup.innerHTML = `
+              <h2 style="margin-bottom: 20px; color: #ffc107;">🎉 Event Published!</h2>
+              <p style="font-size: 1.3rem; margin-bottom: 24px;">
+                Your event <strong>${eventTitle}</strong> is now live!
+              </p>
+              <p style="margin-bottom: 32px;">
+                Dates: ${startDate} → ${endDate}<br>
+                You can now view and manage it in "My Events".
+              </p>
+              <button id="closePopupBtn" style="
+                padding: 14px 40px; background: #ffc107; color: #212529;
+                border: none; border-radius: 8px; font-size: 1.1rem;
+                font-weight: 600; cursor: pointer;
+              ">
+                Close & Continue
+              </button>
+            `;
+
+            document.body.appendChild(popup);
+
+            // Close popup when clicked
+            document
+              .getElementById("closePopupBtn")
+              .addEventListener("click", function () {
+                popup.remove();
+                // Optional: redirect to dashboard or my-events page
+                // window.location.href = 'dashboard.html';
+              });
+
+            // Optional: console log for developers
+            console.log("Event Published:", {
+              title: eventTitle,
+              start: startDate,
+              end: endDate,
+              // ... you can add more fields here
+            });
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

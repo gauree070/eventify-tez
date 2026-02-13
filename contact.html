@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — TezEvents | Get in Touch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo-wrapper">
+          <img
+            src="assets\image\tez-logo.png"
+            alt="TezEvents"
+            width="70"
+            height="70"
+          />
+
+          <div class="logo-text">TezEvents</div>
+        </div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#" class="btn btn-outline">Log In</a>
+          <a href="#" class="btn btn-primary">Get Started Free</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Get in Touch</h1>
+        <p>
+          Have questions about hosting an event, our features, pricing, or need
+          support?<br />We're here to help — drop us a message!
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-main">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Form Side -->
+          <div class="contact-form-side">
+            <h2>Send us a Message</h2>
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  required
+                  placeholder="Gauree Sharma"
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  required
+                  placeholder="gauree@example.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" required>
+                  <option value="">Select one</option>
+                  <option value="event-support">Event Support / Help</option>
+                  <option value="pricing">Pricing & Plans</option>
+                  <option value="features">Feature Request</option>
+                  <option value="partnership">Partnership / Sponsorship</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message *</label>
+                <textarea
+                  id="message"
+                  rows="6"
+                  required
+                  placeholder="Tell us about your event or question..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message
+              </button>
+              <p id="formMessage" class="form-message"></p>
+            </form>
+          </div>
+
+          <!-- Info Side -->
+          <div class="contact-info-side">
+            <h2>Contact Information</h2>
+
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div>
+                <h4>Email</h4>
+                <p>
+                  support@tezevents.com<br />hello@tezevents.com (general
+                  inquiries)
+                </p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <h4>Phone / WhatsApp</h4>
+                <p>+91 98765 43210<br />(Mon–Sat, 10 AM – 7 PM IST)</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <h4>Office (Nagpur)</h4>
+                <p>
+                  TezTech Innovations<br />Near VNIT, South Ambazari Road<br />Nagpur,
+                  Maharashtra 440010, India
+                </p>
+              </div>
+            </div>
+
+            <!-- Map Embed -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.123456789!2d79.123456789!3d21.123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c123456789ab%3A0xabcdef1234567890!2sVNIT+Nagpur!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                width="100%"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <!-- Social -->
+            <div class="social-links">
+              <h4>Follow Us</h4>
+              <a href="#" class="social-icon">Twitter</a>
+              <a href="#" class="social-icon">LinkedIn</a>
+              <a href="#" class="social-icon">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-question">
+              How do I create an event on TezEvents?
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sign up or log in → Go to Dashboard → Click "Create New Event" →
+                Follow the multi-step wizard to add details, tickets, and
+                publish.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              What payment methods do you support?
+            </button>
+            <div class="faq-answer">
+              <p>
+                UPI, Credit/Debit Cards, Net Banking, Wallets (Razorpay powered)
+                — secure & instant.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Can I get a custom demo or onboarding help?
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes! Reply to this form or email support@tezevents.com — our
+                team will schedule a personalized walkthrough.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <h2>Still Have Questions?</h2>
+        <p>We're ready to help make your next event a success.</p>
+        <a href="#contactForm" class="btn btn-primary btn-lg"
+          >Send Message Now</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="logo-wrapper">
+            <img
+              src="assets\image\tez-logo.png"
+              alt="TezEvents"
+              width="70"
+              height="70"
+            />
+
+            <div class="logo-text">TezEvents</div>
+          </div>
+          <p>Fast. Smart. Unforgettable events — powered by TEZTECCH.</p>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 TezEvents by TEZTECCH. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

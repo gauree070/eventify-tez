@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enventify — Modern Event Management Platform</title>
+
+    <!-- Google Fonts: Rubik (weights 300,400,500,600,700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header class="header">
+      <div class="container">
+        <img
+          src="assets\image\tez-logo.png"
+          alt="TezEvents"
+          width="70"
+          height="70"
+        />
+
+        <div class="logo">TezEvents</div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="event-detail.html">Events</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#" class="btn btn-outline">Log In</a>
+          <a href="#" class="btn btn-primary">Get Started Free</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Create, Manage & Elevate<br />Every Event Experience</h1>
+          <p>
+            All-in-one platform for in-person, virtual & hybrid events.
+            Ticketing, networking, check-in, analytics — simplified.
+          </p>
+          <div class="hero-buttons">
+            <a href="dashboard.html" class="btn btn-primary btn-lg"
+              >Start Your Event Now</a
+            >
+            <a href="#" class="btn btn-outline btn-lg">Watch Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Powerful Features for Modern Events</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎟️</div>
+            <h3>Smart Ticketing</h3>
+            <p>
+              Multiple ticket types, early-bird, group discounts, secure
+              payments.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>Agenda & Sessions</h3>
+            <p>Custom schedules, speakers, tracks, live updates & reminders.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🤝</div>
+            <h3>Networking Tools</h3>
+            <p>Matchmaking, 1:1 meetings, tag-based connections, chat.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>Fast Check-in</h3>
+            <p>QR codes, badge printing, real-time attendee tracking.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Analytics Dashboard</h3>
+            <p>Engagement metrics, feedback, real-time insights.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Mobile Event App</h3>
+            <p>
+              Branded app experience — schedule, maps, polls, notifications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to Host Your Best Event Yet?</h2>
+        <p>Join thousands of organizers who trust TezEvents.</p>
+        <a href="#" class="btn btn-primary btn-lg">Create Event Free →</a>
+      </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section id="events" class="events-section">
+      <div class="container">
+        <h2 class="section-title">Featured & Upcoming Events</h2>
+
+        <div class="events-carousel">
+          <div class="carousel-track" id="carouselTrack">
+            <!-- Event cards will be here – duplicated for infinite loop effect -->
+            <div class="event-card">
+              <div
+                class="event-image"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&quot;);
+                "
+              ></div>
+              <div class="event-info">
+                <span class="event-date">March 15–17, 2026</span>
+                <h3>Tech Summit Nagpur 2026</h3>
+                <p>AI, Web3 & Future of Work – join 5,000+ innovators.</p>
+                <a href="#" class="btn btn-outline">Get Tickets</a>
+              </div>
+            </div>
+            <div class="event-card">
+              <div
+                class="event-image"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1505373877291-9030afd392fe?auto=format&fit=crop&q=80&quot;);
+                "
+              ></div>
+              <div class="event-info">
+                <span class="event-date">April 5, 2026</span>
+                <h3>Startup Pitch Night</h3>
+                <p>Local founders present to investors – free entry!</p>
+                <a href="#" class="btn btn-outline">Register Free</a>
+              </div>
+            </div>
+            <div class="event-card">
+              <div
+                class="event-image"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&q=80&quot;);
+                "
+              ></div>
+              <div class="event-info">
+                <span class="event-date">May 20–22, 2026</span>
+                <h3>Design & Creativity Fest</h3>
+                <p>Workshops, exhibits & networking for creatives.</p>
+                <a href="#" class="btn btn-outline">Learn More</a>
+              </div>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="event-card">
+              <div
+                class="event-image"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&quot;);
+                "
+              ></div>
+              <div class="event-info">
+                <span class="event-date">March 15–17, 2026</span>
+                <h3>Tech Summit Nagpur 2026</h3>
+                <p>AI, Web3 & Future of Work – join 5,000+ innovators.</p>
+                <a href="#" class="btn btn-outline">Get Tickets</a>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-prev">&#8249;</button>
+          <button class="carousel-next">&#8250;</button>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-wrapper">
+          <h3>Next Big Event Starts In:</h3>
+          <div class="countdown" id="countdown">
+            <div>
+              <span id="days">00</span>
+              <p>Days</p>
+            </div>
+            <div>
+              <span id="hours">00</span>
+              <p>Hours</p>
+            </div>
+            <div>
+              <span id="minutes">00</span>
+              <p>Minutes</p>
+            </div>
+            <div>
+              <span id="seconds">00</span>
+              <p>Seconds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="container">
+        <h2>Stay Updated on Events & Tips</h2>
+        <p>
+          Get exclusive early access, discounts & event trends in your inbox.
+        </p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p id="formMessage" class="form-message"></p>
+      </div>
+    </section>
+    <!-- Auth Modal -->
+    <div class="auth-modal" id="authModal">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="login">Log In</button>
+          <button class="tab-btn" data-tab="signup">Sign Up</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form active">
+          <h2>Welcome Back</h2>
+          <p class="modal-subtitle">Log in to manage your events</p>
+
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input
+              type="email"
+              id="loginEmail"
+              placeholder="hello@enventify.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <div class="form-options">
+            <label><input type="checkbox" /> Remember me</label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Log In</button>
+
+          <div class="divider"><span>or</span></div>
+
+          <button type="button" class="btn btn-social google">
+            Continue with Google
+          </button>
+          <!-- You can add Facebook/Apple later if needed -->
+
+          <p class="switch-text">
+            Don't have an account?
+            <a href="#" class="switch-link" data-tab="signup">Sign up</a>
+          </p>
+        </form>
+
+        <!-- Signup Form -->
+        <form id="signupForm" class="auth-form">
+          <h2>Create Account</h2>
+          <p class="modal-subtitle">Join thousands of event organizers</p>
+
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input
+              type="text"
+              id="signupName"
+              placeholder="Gauree Sharma"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input
+              type="email"
+              id="signupEmail"
+              placeholder="hello@enventify.com"
+              required
+            />
+          </div>
+          <div class="form-group password-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="loginPassword"
+                placeholder="••••••••"
+                required
+              />
+              <span
+                class="toggle-password"
+                onclick="togglePassword('loginPassword', this)"
+              ></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signupConfirmPassword">Confirm Password</label>
+            <input
+              type="password"
+              id="signupConfirmPassword"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <div class="form-options">
+            <label
+              ><input type="checkbox" required /> I agree to the
+              <a href="#">Terms of Service</a> &
+              <a href="#">Privacy Policy</a></label
+            >
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Create Account
+          </button>
+
+          <p class="switch-text">
+            Already have an account?
+            <a href="#" class="switch-link" data-tab="login">Log in</a>
+          </p>
+        </form>
+
+        <div id="formMessageModal" class="form-message"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+       <div class="container">
+        <img
+          src="assets\image\tez-logo.png"
+          alt="TezEvents"
+          width="70"
+          height="70"
+        />
+
+        <div class="logo">TezEvents</div>
+          <p>Simplifying event success since 2026.</p>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 TezEvents. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
